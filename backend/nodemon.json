@@ -1,0 +1,1 @@
+{ "ignore": ["evidence/*", "streams/*", "node_modules"] }

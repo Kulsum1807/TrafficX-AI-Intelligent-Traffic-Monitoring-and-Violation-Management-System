@@ -1,0 +1,10 @@
+Put your trained helmet model here (3 files from the Teachable Machine
+"TensorFlow.js" export):
+
+    model.json
+    weights.bin        (may be named weights.bin or group1-shard1of1.bin)
+    metadata.json
+
+Name your two classes  helmet  and  no_helmet  when training.
+Then refresh the dashboard: the header shows "Helmet: on".
+Full steps: HELMET_TRAINING.md in the project root.
